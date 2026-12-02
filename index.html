@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alcione Carvalho Advocacia | Advogada em Natal/RN</title>
+<meta name="description" content="Advocacia previdenciária, trabalhista e cível em Natal/RN. Mais de 13 anos de experiência. Escritório na Rua Marcílio Dias, 230, Igapó. Fale pelo WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0d2149;
+  --navy-deep:#081733;
+  --navy-soft:#16305f;
+  --gold:#b9975b;
+  --gold-soft:#cdb27e;
+  --ivory:#faf7f0;
+  --ivory-2:#f3eee1;
+  --ink:#1c2434;
+  --muted:#5a6376;
+  --line:rgba(13,33,73,.14);
+  --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6;font-size:16px}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Vollkorn',serif;font-weight:600;line-height:1.15;color:var(--navy)}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:14px}
+h2 em,h1 em{font-style:italic;color:var(--gold);font-weight:500}
+section{padding:88px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.lead{color:var(--muted);font-size:1.06rem;max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#1faa55;color:#fff;font-weight:600;font-size:1rem;padding:15px 28px;border-radius:999px;transition:.25s;box-shadow:0 10px 24px rgba(31,170,85,.28)}
+.btn:hover{background:#178a44;transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy);box-shadow:none}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(250,247,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+.brand{display:flex;align-items:center;gap:13px}
+.brand .mono{width:46px;height:46px;border-radius:12px;background:var(--navy);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;font-family:'Vollkorn',serif;font-size:1.25rem;font-weight:700;letter-spacing:.02em}
+.brand .bname{font-family:'Vollkorn',serif;font-size:1.18rem;font-weight:700;color:var(--navy);line-height:1.1}
+.brand .bsub{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+nav.main{display:flex;gap:30px;font-size:.94rem;font-weight:500;color:var(--navy)}
+nav.main a:hover{color:var(--gold)}
+.header-cta{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;padding:11px 20px;border-radius:999px;font-weight:600;font-size:.92rem;transition:.25s}
+.header-cta:hover{background:var(--navy-soft)}
+.header-cta svg{width:17px;height:17px}
+@media(max-width:860px){nav.main{display:none}}
+/* Hero */
+.hero{background:linear-gradient(160deg,var(--navy-deep) 0%,var(--navy) 55%,var(--navy-soft) 100%);color:#fff;padding:96px 0 84px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:460px;height:460px;border:1px solid rgba(185,151,91,.35);border-radius:50%}
+.hero::before{content:"";position:absolute;right:-60px;top:-60px;width:300px;height:300px;border:1px solid rgba(185,151,91,.22);border-radius:50%}
+.hero .eyebrow{color:var(--gold-soft)}
+.hero h1{color:#fff;font-size:clamp(2.4rem,5.2vw,3.9rem);max-width:760px;margin-bottom:20px}
+.hero h1 em{color:var(--gold-soft)}
+.hero .sub{font-size:1.22rem;font-weight:600;color:#fff;max-width:620px;margin-bottom:12px}
+.hero p{color:rgba(255,255,255,.78);max-width:580px;margin-bottom:32px;font-weight:300;font-size:1.05rem}
+.hero .micro{margin-top:14px;font-size:.86rem;color:rgba(255,255,255,.65)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px;position:relative;z-index:2}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(205,178,126,.5);color:#fff;font-size:.86rem;font-weight:500;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.05)}
+.pill svg{width:15px;height:15px;stroke:var(--gold-soft)}
+/* Dor */
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+@media(max-width:860px){.dor-grid{grid-template-columns:1fr}}
+.dor-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;transition:.25s}
+.dor-card:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(13,33,73,.10)}
+.dor-card .ic{width:50px;height:50px;border-radius:14px;background:var(--ivory-2);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.dor-card .ic svg{width:25px;height:25px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.dor-card h3{font-size:1.22rem;margin-bottom:8px}
+.dor-card p{color:var(--muted);font-size:.95rem}
+.center-cta{text-align:center;margin-top:44px}
+/* Áreas */
+.areas{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.area-row{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:26px;padding:38px 0;border-bottom:1px solid var(--line);align-items:start}
+.area-row:last-child{border-bottom:none}
+@media(max-width:860px){.area-row{grid-template-columns:1fr;gap:10px}}
+.area-num{font-family:'Vollkorn',serif;font-size:2.6rem;font-weight:500;color:var(--gold);line-height:1}
+.area-row h3{font-size:1.55rem}
+.area-row .desc{color:var(--muted);font-size:.97rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{font-size:.8rem;font-weight:500;background:var(--ivory-2);color:var(--navy);padding:6px 13px;border-radius:999px;border:1px solid var(--line)}
+/* Sobre */
+.sobre-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+@media(max-width:900px){.sobre-grid{grid-template-columns:1fr;gap:40px}}
+.photo-zone{position:relative;max-width:430px;margin:0 auto;width:100%}
+.arch{border-radius:999px 999px var(--radius) var(--radius);overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(13,33,73,.20);outline:1px solid var(--line)}
+.arch img{width:100%;height:auto}
+.float-card{position:absolute;right:-16px;bottom:34px;background:var(--navy);color:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 18px 36px rgba(8,23,51,.35);display:flex;align-items:center;gap:13px}
+.float-card .big{font-family:'Vollkorn',serif;font-size:1.7rem;font-weight:700;color:var(--gold-soft);line-height:1}
+.float-card .small{font-size:.78rem;color:rgba(255,255,255,.82);line-height:1.35}
+.sobre-txt p{color:var(--muted);margin-bottom:16px}
+.sobre-txt p strong{color:var(--navy)}
+.checks{margin:22px 0 30px;display:grid;gap:12px}
+.checks li{list-style:none;display:flex;gap:11px;align-items:flex-start;font-size:.97rem}
+.checks svg{width:19px;height:19px;flex:none;stroke:var(--gold);fill:none;stroke-width:2;margin-top:3px}
+/* Diferenciais */
+.dif{background:var(--navy);color:#fff}
+.dif h2{color:#fff}
+.dif .lead{color:rgba(255,255,255,.72)}
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:46px}
+@media(max-width:980px){.dif-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.dif-grid{grid-template-columns:1fr}}
+.dif-card{border:1px solid rgba(205,178,126,.35);border-radius:var(--radius);padding:28px 24px;background:rgba(255,255,255,.04)}
+.dif-card .ic{margin-bottom:16px}
+.dif-card .ic svg{width:28px;height:28px;stroke:var(--gold-soft);fill:none;stroke-width:1.4}
+.dif-card h3{color:#fff;font-size:1.15rem;margin-bottom:8px}
+.dif-card p{font-size:.92rem;color:rgba(255,255,255,.72)}
+/* CTA final */
+.cta-final{text-align:center}
+.cta-final h2{max-width:680px;margin:0 auto 14px}
+.cta-final .lead{margin:0 auto 30px;text-align:center}
+/* Contato */
+.contato{background:#fff;border-top:1px solid var(--line)}
+.contato-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px}
+@media(max-width:900px){.contato-grid{grid-template-columns:1fr}}
+.info-item{display:flex;gap:15px;margin-bottom:26px;align-items:flex-start}
+.info-item .ic{width:46px;height:46px;flex:none;border-radius:13px;background:var(--ivory-2);display:flex;align-items:center;justify-content:center}
+.info-item .ic svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.info-item h4{font-family:'Vollkorn',serif;color:var(--navy);font-size:1.05rem;margin-bottom:2px}
+.info-item p{color:var(--muted);font-size:.95rem}
+form{background:var(--ivory);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px}
+form h3{font-size:1.3rem;margin-bottom:6px}
+form .fsub{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.85rem;font-weight:600;color:var(--navy);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:11px;font-family:'Inter',sans-serif;font-size:.96rem;background:#fff;color:var(--ink)}
+.field textarea{resize:vertical;min-height:96px}
+form .btn{width:100%;justify-content:center;border:none;cursor:pointer;font-family:'Inter',sans-serif}
+/* Footer */
+footer{background:var(--navy-deep);color:rgba(255,255,255,.75);padding:52px 0 30px;font-size:.92rem}
+.foot-grid{display:flex;flex-wrap:wrap;gap:36px;justify-content:space-between;margin-bottom:34px}
+footer .bname{font-family:'Vollkorn',serif;color:#fff;font-size:1.25rem;font-weight:700}
+footer .bsub{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft);font-weight:600}
+.foot-col h5{color:#fff;font-family:'Vollkorn',serif;font-size:1rem;margin-bottom:10px}
+.foot-col p,.foot-col a{display:block;color:rgba(255,255,255,.72);margin-bottom:5px}
+.foot-col a:hover{color:var(--gold-soft)}
+.foot-base{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem;color:rgba(255,255,255,.5)}
+/* WhatsApp flutuante */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#1faa55;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(31,170,85,.4);transition:.25s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:29px;height:29px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio">
+      <span class="mono">AC</span>
+      <span>
+        <span class="bname">Alcione Carvalho</span><br>
+        <span class="bsub">Advocacia e Consultoria Jurídica</span>
+      </span>
+    </a>
+    <nav class="main">
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/5584999714788?text=Ol%C3%A1%2C%20Dra.%20Alcione.%20Vim%20pelo%20site%20e%20quero%20orienta%C3%A7%C3%A3o%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.39-.12-.55.13-.16.24-.61.8-.75.97-.13.16-.27.18-.5.06-.23-.13-1-.37-1.9-1.17-.7-.62-1.17-1.39-1.3-1.62-.14-.24-.02-.37.1-.49.11-.1.25-.27.37-.4.12-.14.16-.24.25-.4.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <span class="eyebrow">Advocacia em Natal, RN</span>
+    <h1>Seus direitos defendidos com <em>experiência</em> e atenção de verdade</h1>
+    <p class="sub">Previdenciário, trabalhista e cível em um só escritório.</p>
+    <p>Há mais de 13 anos, a Dra. Alcione Carvalho orienta e representa clientes em Natal e região com atendimento próximo, linguagem clara e compromisso com o resultado de cada caso.</p>
+    <a class="btn" href="https://wa.me/5584999714788?text=Ol%C3%A1%2C%20Dra.%20Alcione.%20Vim%20pelo%20site%20e%20quero%20orienta%C3%A7%C3%A3o%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.39-.12-.55.13-.16.24-.61.8-.75.97-.13.16-.27.18-.5.06-.23-.13-1-.37-1.9-1.17-.7-.62-1.17-1.39-1.3-1.62-.14-.24-.02-.37.1-.49.11-.1.25-.27.37-.4.12-.14.16-.24.25-.4.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></svg>
+      Falar no WhatsApp
+    </a>
+    <p class="micro">Atendimento em horário comercial. Conte o seu caso com total sigilo.</p>
+    <div class="pills">
+      <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg>Mais de 13 anos de experiência</span>
+      <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg>Atendimento direto com a advogada</span>
+      <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg>Escritório no Igapó, em Natal</span>
+    </div>
+  </div>
+</section>
+
+<section id="dor">
+  <div class="wrap">
+    <span class="eyebrow">Como posso ajudar</span>
+    <h2>Nem toda dúvida precisa virar um <em>problema</em></h2>
+    <p class="lead">Muitos casos se resolvem com orientação certa logo no início. Se você se reconhece em alguma destas situações, vale conversar antes de decidir sozinho.</p>
+    <div class="dor-grid">
+      <div class="dor-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 0a5 5 0 0 1 5 5H7a5 5 0 0 1 5-5zm-5 5l-2.5 6a3.5 3.5 0 0 0 5 0L7 11zm10 0l-2.5 6a3.5 3.5 0 0 0 5 0L17 11zM9 21h6m-3-3v3"/></svg></div>
+        <h3>Benefício negado pelo INSS</h3>
+        <p>Aposentadoria, auxílio ou BPC indeferido não é o fim da linha. É possível recorrer e, em muitos casos, reverter a decisão com a documentação correta.</p>
+      </div>
+      <div class="dor-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+        <h3>Direitos do trabalho desrespeitados</h3>
+        <p>Demissão sem pagamento completo, horas extras não pagas ou vínculo não reconhecido geram valores que são seus por direito e têm prazo para cobrar.</p>
+      </div>
+      <div class="dor-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6z"/><path d="M14 3v6h6M9 14h6M9 17h4"/></svg></div>
+        <h3>Contrato, cobrança ou prejuízo</h3>
+        <p>Questões cíveis fazem parte da vida: um contrato mal cumprido, uma cobrança indevida ou um dano que precisa ser reparado. Orientação cedo evita prejuízo maior.</p>
+      </div>
+    </div>
+    <div class="center-cta">
+      <a class="btn ghost" href="#contato">Contar o meu caso</a>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <span class="eyebrow">Áreas de atuação</span>
+    <h2>Três frentes, um só <em>compromisso</em></h2>
+    <p class="lead">Atuação concentrada nas áreas em que o escritório construiu sua experiência ao longo de mais de uma década.</p>
+    <div class="area-row">
+      <div class="area-num">01</div>
+      <div>
+        <h3>Direito Previdenciário</h3>
+        <div class="tags">
+          <span class="tag">Aposentadorias</span>
+          <span class="tag">Benefícios por incapacidade</span>
+          <span class="tag">Pensão por morte</span>
+          <span class="tag">BPC/LOAS</span>
+          <span class="tag">Recursos ao INSS</span>
+        </div>
+      </div>
+      <p class="desc">Análise do histórico de contribuições, entrada e acompanhamento de pedidos junto ao INSS, recursos contra benefícios negados e orientação para você receber o valor correto, sem perder prazos importantes.</p>
+    </div>
+    <div class="area-row">
+      <div class="area-num">02</div>
+      <div>
+        <h3>Direito Trabalhista</h3>
+        <div class="tags">
+          <span class="tag">Verbas rescisórias</span>
+          <span class="tag">Horas extras</span>
+          <span class="tag">Reconhecimento de vínculo</span>
+          <span class="tag">Acordos trabalhistas</span>
+          <span class="tag">Ações trabalhistas</span>
+        </div>
+      </div>
+      <p class="desc">Defesa dos direitos de quem trabalha: conferência de rescisões, cobrança de valores não pagos, reconhecimento de vínculo de emprego e representação em acordos e processos na Justiça do Trabalho.</p>
+    </div>
+    <div class="area-row">
+      <div class="area-num">03</div>
+      <div>
+        <h3>Direito Cível</h3>
+        <div class="tags">
+          <span class="tag">Contratos</span>
+          <span class="tag">Cobranças</span>
+          <span class="tag">Indenizações</span>
+          <span class="tag">Responsabilidade civil</span>
+          <span class="tag">Acordos extrajudiciais</span>
+        </div>
+      </div>
+      <p class="desc">Soluções para os conflitos do dia a dia: revisão e cobrança de contratos, reparação de danos, cobranças indevidas e negociação de acordos, buscando sempre o caminho mais rápido e seguro para o seu caso.</p>
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="photo-zone">
+      <div class="arch"><img src="foto-alcione.svg" alt="Dra. Alcione Carvalho, advogada em Natal/RN"></div>
+      <div class="float-card">
+        <span class="big">13+</span>
+        <span class="small">anos de experiência<br>na advocacia</span>
+      </div>
+    </div>
+    <div class="sobre-txt">
+      <span class="eyebrow">Sobre a advogada</span>
+      <h2>Dra. Alcione <em>Carvalho</em></h2>
+      <p>Com <strong>mais de 13 anos de experiência</strong>, a Dra. Alcione Carvalho atua em Natal/RN nas áreas previdenciária, trabalhista e cível, com um jeito de advogar que une técnica, ética e proximidade com cada cliente.</p>
+      <p>Formada em 2010 e pós-graduada em Direito do Trabalho e Previdenciário, ela atende pessoalmente quem procura o escritório: você explica o seu caso, entende os caminhos possíveis e acompanha cada etapa sem juridiquês.</p>
+      <p>O escritório fica na <strong>Rua Marcílio Dias, 230, no Igapó</strong>, em frente à Unimed Zona Norte, com atendimento presencial e também pelo WhatsApp para quem prefere resolver de onde estiver.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Atendimento feito diretamente pela advogada, do primeiro contato à conclusão</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Explicação clara dos seus direitos, dos prazos e das chances reais do caso</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Sigilo absoluto sobre tudo o que você compartilhar</li>
+      </ul>
+      <a class="btn" href="https://wa.me/5584999714788?text=Ol%C3%A1%2C%20Dra.%20Alcione.%20Vim%20pelo%20site%20e%20quero%20orienta%C3%A7%C3%A3o%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.39-.12-.55.13-.16.24-.61.8-.75.97-.13.16-.27.18-.5.06-.23-.13-1-.37-1.9-1.17-.7-.62-1.17-1.39-1.3-1.62-.14-.24-.02-.37.1-.49.11-.1.25-.27.37-.4.12-.14.16-.24.25-.4.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></svg>
+        Conversar com a Dra. Alcione
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="dif" id="diferenciais">
+  <div class="wrap">
+    <span class="eyebrow">Diferenciais</span>
+    <h2>Por que confiar o seu caso a este <em>escritório</em></h2>
+    <p class="lead">Quem procura um advogado geralmente está passando por um momento difícil. O atendimento foi pensado para esse momento.</p>
+    <div class="dif-grid">
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+        <h3>Atendimento pessoal</h3>
+        <p>Seu caso é atendido pela própria Dra. Alcione, sem passar por intermediários. Você sempre sabe com quem está falando.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2.3-2.9A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg></div>
+        <h3>Linguagem clara</h3>
+        <p>Nada de juridiquês. Você entende seus direitos, os documentos necessários e cada passo do processo em linguagem simples.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Ética e sigilo</h3>
+        <p>Mais de 13 anos de atuação com ética e comprometimento. Tudo o que você contar fica protegido pelo sigilo profissional.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+        <h3>Escritório no Igapó</h3>
+        <p>Endereço fixo e conhecido na Zona Norte de Natal, na Rua Marcílio Dias, 230, em frente à Unimed ZN. Fácil de chegar e de encontrar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap">
+    <span class="eyebrow" style="justify-content:center">Primeiro passo</span>
+    <h2>Conte o seu caso e receba <em>orientação</em></h2>
+    <p class="lead">Envie uma mensagem pelo WhatsApp ou preencha o formulário abaixo. A Dra. Alcione avalia a sua situação e explica os próximos passos, sem compromisso.</p>
+    <a class="btn" href="https://wa.me/5584999714788?text=Ol%C3%A1%2C%20Dra.%20Alcione.%20Vim%20pelo%20site%20e%20quero%20orienta%C3%A7%C3%A3o%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.39-.12-.55.13-.16.24-.61.8-.75.97-.13.16-.27.18-.5.06-.23-.13-1-.37-1.9-1.17-.7-.62-1.17-1.39-1.3-1.62-.14-.24-.02-.37.1-.49.11-.1.25-.27.37-.4.12-.14.16-.24.25-.4.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></svg>
+      Chamar no WhatsApp
+    </a>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <span class="eyebrow">Contato</span>
+      <h2>Fale com o <em>escritório</em></h2>
+      <p class="lead" style="margin-bottom:34px">Atendimento presencial no Igapó e também pelo WhatsApp, para você escolher o jeito mais fácil de começar.</p>
+      <div class="info-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+        <div>
+          <h4>Endereço</h4>
+          <p>Rua Marcílio Dias, 230, Igapó<br>Natal/RN, em frente à Unimed Zona Norte</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></div>
+        <div>
+          <h4>WhatsApp</h4>
+          <p>(84) 99971-4788<br>Atendimento em horário comercial</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <div>
+          <h4>Como funciona</h4>
+          <p>Você conta o caso, recebe a orientação inicial e só então decide como seguir. Sem compromisso.</p>
+        </div>
+      </div>
+    </div>
+    <form id="form-contato">
+      <h3>Conte o seu caso</h3>
+      <p class="fsub">Preencha e envie: a mensagem chega pronta no WhatsApp do escritório.</p>
+      <div class="field">
+        <label for="f-nome">Seu nome</label>
+        <input id="f-nome" type="text" placeholder="Como posso te chamar?" required>
+      </div>
+      <div class="field">
+        <label for="f-area">Área do caso</label>
+        <select id="f-area" required>
+          <option value="">Selecione</option>
+          <option>Previdenciário (INSS, aposentadoria, benefício)</option>
+          <option>Trabalhista</option>
+          <option>Cível (contrato, cobrança, indenização)</option>
+          <option>Outro assunto</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-msg">Resumo do caso</label>
+        <textarea id="f-msg" placeholder="Descreva em poucas linhas o que aconteceu" required></textarea>
+      </div>
+      <button class="btn" type="submit">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.39-.12-.55.13-.16.24-.61.8-.75.97-.13.16-.27.18-.5.06-.23-.13-1-.37-1.9-1.17-.7-.62-1.17-1.39-1.3-1.62-.14-.24-.02-.37.1-.49.11-.1.25-.27.37-.4.12-.14.16-.24.25-.4.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></svg>
+        Enviar pelo WhatsApp
+      </button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <span class="bname">Alcione Carvalho</span><br>
+        <span class="bsub">Advocacia e Consultoria Jurídica</span>
+        <p style="margin-top:14px;max-width:300px">Advocacia previdenciária, trabalhista e cível em Natal/RN, com mais de 13 anos de experiência.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Áreas de atuação</h5>
+        <a href="#areas">Direito Previdenciário</a>
+        <a href="#areas">Direito Trabalhista</a>
+        <a href="#areas">Direito Cível</a>
+      </div>
+      <div class="foot-col">
+        <h5>Contato</h5>
+        <p>Rua Marcílio Dias, 230, Igapó, Natal/RN</p>
+        <a href="https://wa.me/5584999714788" target="_blank" rel="noopener">WhatsApp: (84) 99971-4788</a>
+        <a href="https://www.instagram.com/alcionecarvalho.adv" target="_blank" rel="noopener">Instagram: @alcionecarvalho.adv</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Alcione Carvalho Advocacia e Consultoria Jurídica</span>
+      <span>Natal, Rio Grande do Norte</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5584999714788?text=Ol%C3%A1%2C%20Dra.%20Alcione.%20Vim%20pelo%20site%20e%20quero%20orienta%C3%A7%C3%A3o%20sobre%20o%20meu%20caso." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.39-.12-.55.13-.16.24-.61.8-.75.97-.13.16-.27.18-.5.06-.23-.13-1-.37-1.9-1.17-.7-.62-1.17-1.39-1.3-1.62-.14-.24-.02-.37.1-.49.11-.1.25-.27.37-.4.12-.14.16-.24.25-.4.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></svg>
+</a>
+
+<script>
+document.getElementById('form-contato').addEventListener('submit', function(e){
+  e.preventDefault();
+  var nome = document.getElementById('f-nome').value.trim();
+  var area = document.getElementById('f-area').value;
+  var msg = document.getElementById('f-msg').value.trim();
+  var texto = 'Olá, Dra. Alcione. Meu nome é ' + nome + '. Preciso de orientação na área: ' + area + '. Resumo do caso: ' + msg;
+  window.open('https://wa.me/5584999714788?text=' + encodeURIComponent(texto), '_blank');
+});
+</script>
+
+</body>
+</html>
